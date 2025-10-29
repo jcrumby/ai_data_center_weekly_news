@@ -1,0 +1,9 @@
+.venv/
+.env
+__pycache__/
+**/__pycache__/
+*.pyc
+ai_dc_articles_raw.json
+ai_dc_articles_summarized.json
+ai_dc_articles_scored.json
+venv/
